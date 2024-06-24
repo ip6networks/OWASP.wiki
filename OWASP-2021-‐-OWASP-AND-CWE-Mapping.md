@@ -1,4 +1,4 @@
-(https://cwe.mitre.org/data/definitions/1344.html)
+[OWASP-CWE Mapping](https://cwe.mitre.org/data/definitions/1344.html)
 
 1) **Broken access control** - 
 - Authorization bypass through user controller key
